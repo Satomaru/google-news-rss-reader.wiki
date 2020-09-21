@@ -8,7 +8,8 @@
 
 GitHubへの接続は、HTTPSではうまくいきませんでしたので、SSHでの接続を紹介します。
 
-SSHで接続するには鍵を生成する必要があります。iOS上では、例えばTermiusで生成できます。
+SSHで接続するには鍵を生成する必要があります。iOSでは、例えばTermiusで生成できます。
+Termiusは課金しなくても無料で大丈夫です。
 
 [Termius - SSH client](https://apps.apple.com/jp/app/termius-ssh-client/id549039908?uo=4)
 
@@ -20,7 +21,7 @@ SSHで接続するには鍵を生成する必要があります。iOS上では�
 * Type: RSA
 * Key Size: 2048
 * Cipher: AES-256
-* Passphrase: (空欄でOK)
+* Passphrase: (空欄)
 
 すると、`Keychain` に生成した鍵が表示されますので、長押しして `Edit` を選択してください。
 表示された情報の中に `Private` と `Public` というものがありますので、これを控えておきます。
@@ -35,5 +36,20 @@ GitHubの `Personal settings` を開き、`SSH and GPG keys` を選択します�
 
 ## play.jsのGit設定を変更する
 
+play.jsでプッシュしたいプロジェクトを開き、左のアイコンから `Git` (段ボール箱のアイコン)　をタップします。
+下の方に `Settings` という項目がありますのでタップして、以下を入力して `Save` をタップします。
+
+* Repository address: (作成したGitHubリポジトリからSSHアドレスを取得)
+* UserName: (空欄)
+* Password: (空欄)
+* SSH Keys
+    * Public Key: (Termiusで控えたPublicの値)
+    * Private Key: (Termiusで控えたPrivateの値)
+    * Private Key Passphrase: (空欄)
+* Signature
+    * Name: (GitHubアカウント名)
+    * E-mail: (GitHubアカウントのメールアドレス)
+
 ## commitおよびpushを行う
 
+これでplay.jsからGitHubにプッシュが行えるようになります。
