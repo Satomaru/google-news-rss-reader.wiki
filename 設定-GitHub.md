@@ -24,7 +24,7 @@ Termiusは課金しなくても無料で大丈夫です。
 * Passphrase: (空欄)
 
 すると、`Keychain` に生成した鍵が表示されますので、長押しして `Edit` を選択してください。
-表示された情報の中に `Private` と `Public` というものがありますので、これを控えておきます。
+表示された情報の中に `Private` (秘密鍵) と `Public` (公開鍵) がありますので、これを控えておきます。
 
 ## GitHubに公開鍵を登録する
 
@@ -32,7 +32,7 @@ GitHubの `Personal settings` を開き、`SSH and GPG keys` を選択します�
 `New SSH key` をタップし、以下を入力して `Add SSH key` をタップしてください。
 
 * Title: (任意)
-* Key: (Termiusで控えたPublicの値)
+* Key: (生成した公開鍵)
 
 ## play.jsのGit設定を変更する
 
@@ -43,8 +43,8 @@ play.jsでプッシュしたいプロジェクトを開き、左のアイコン�
 * UserName: (空欄)
 * Password: (空欄)
 * SSH Keys
-    * Public Key: (Termiusで控えたPublicの値)
-    * Private Key: (Termiusで控えたPrivateの値)
+    * Public Key: (生成した公開鍵)
+    * Private Key: (生成した秘密鍵)
     * Private Key Passphrase: (空欄)
 * Signature
     * Name: (GitHubアカウント名)
