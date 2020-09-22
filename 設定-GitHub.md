@@ -1,10 +1,10 @@
 ここでは、play.jsからGitHubにプロジェクトを新規でプッシュする手順を紹介します。
 
-## GitHubに予め空のリポジトリを作成しておく
+### GitHubに予め空のリポジトリを作成しておく
 
 リポジトリにはファイル（README.md、.gitignore、LICENSE.mdなど）を置かない方が楽です。
 
-## Termius等でSSHの鍵を生成する
+### Termius等でSSHの鍵を生成する
 
 GitHubへの接続は、HTTPSではうまくいきませんでしたので、SSHでの接続を紹介します。
 
@@ -26,7 +26,7 @@ Termiusは課金しなくても無料で大丈夫です。
 すると、`Keychain` に生成した鍵が表示されますので、長押しして `Edit` を選択してください。
 表示された情報の中に `Private` (秘密鍵) と `Public` (公開鍵) がありますので、これを控えておきます。
 
-## GitHubに公開鍵を登録する
+### GitHubに公開鍵を登録する
 
 GitHubの `Personal settings` を開き、`SSH and GPG keys` を選択します。
 `New SSH key` をタップし、以下を入力して `Add SSH key` をタップしてください。
@@ -34,7 +34,7 @@ GitHubの `Personal settings` を開き、`SSH and GPG keys` を選択します�
 * Title: (任意)
 * Key: (生成した公開鍵)
 
-## play.jsのGit設定を変更する
+### play.jsのGit設定を変更する
 
 play.jsでプッシュしたいプロジェクトを開き、左のアイコンから `Git` (段ボール箱のアイコン)　をタップします。
 下の方に `Settings` という項目がありますのでタップして、以下を入力して `Save` をタップします。
@@ -50,6 +50,6 @@ play.jsでプッシュしたいプロジェクトを開き、左のアイコン�
     * Name: (GitHubアカウント名)
     * E-mail: (GitHubアカウントのメールアドレス)
 
-## commitおよびpushを行う
+### commitおよびpushを行う
 
 これでplay.jsからGitHubにプッシュが行えるようになります。
