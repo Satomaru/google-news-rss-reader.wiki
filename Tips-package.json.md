@@ -1,6 +1,6 @@
 ## scriptsを実行する方法
 
-package.jsonにscriptsを定義した後、
+`package.json` に `scripts` を定義した後、
 画面下ペインにあるコンソールの上部にある `$ default: node index.js` をタップすると、
 `Scripts` ダイアログが表示されます。
 
