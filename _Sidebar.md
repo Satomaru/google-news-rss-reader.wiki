@@ -1,3 +1,4 @@
 * [[Home]]
-* 設定
-    * [[GitHub|設定-GitHub]]
+* Tips
+    * [[GitHub|Tips-GitHub]]
+    * [[package.json|Tips-package.json]]
