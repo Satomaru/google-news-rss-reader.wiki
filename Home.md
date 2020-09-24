@@ -3,7 +3,7 @@
 [play.js - JavaScript IDE](https://apps.apple.com/jp/app/play-js-javascript-ide/id1423330822)
 
 iOS上でNode.jsを記述して実行することができます。
-エディタの出来も悪くないですし、gitクライアントの機能を持っているのがありがたいです。
+iOSファイルでファイル管理ができたり、gitクライアントの機能を持っていたりするのがありがたいです。
 
 ただ、以下の2点で困ってます。
 
